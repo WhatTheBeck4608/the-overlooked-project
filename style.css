@@ -348,15 +348,6 @@ nav a:hover {
   box-shadow: 0 10px 24px rgba(47, 43, 39, 0.12);
 }
 
-.video-placeholder {
-  background-color: #fbf8f2;
-  border: 1px dashed #b8ad9e;
-  padding: 3rem 1.5rem;
-  border-radius: 18px;
-  text-align: center;
-  color: #7a6f63;
-  font-style: italic;
-}
 
 
 /* ---------- Rock Gallery ---------- */
@@ -483,4 +474,27 @@ nav a:hover {
   }
 }
 
+.video-wrapper {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 18px;
+  border: 1px solid #d7ccbd;
+  box-shadow: 0 6px 16px rgba(47, 43, 39, 0.08);
+}
 
+.video-wrapper iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video-link {
+  margin-top: 0.75rem;
+  text-align: center;
+  font-style: italic;
+  color: #6f6254;
+}
