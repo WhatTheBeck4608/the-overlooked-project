@@ -348,6 +348,48 @@ nav a:hover {
   box-shadow: 0 10px 24px rgba(47, 43, 39, 0.12);
 }
 
+.story-feature-portrait {
+  max-width: 520px;
+  margin: 2rem auto 0;
+}
+
+.story-feature-portrait img {
+  display: block;
+  width: 100%;
+  border-radius: 18px;
+  border: 1px solid #c8bcae;
+  box-shadow: 0 6px 16px rgba(47, 43, 39, 0.12);
+}
+
+.story-inline-image {
+  max-width: 450px;
+  margin: 2rem auto 2.25rem;
+  text-align: center;
+}
+
+.story-wide-image {
+  max-width: 540px;
+  margin: 2rem auto 2.5rem;
+  text-align: center;
+}
+
+.story-inline-image img,
+.story-wide-image img {
+  display: block;
+  width: 100%;
+  border-radius: 18px;
+  border: 1px solid #c8bcae;
+  box-shadow: 0 6px 16px rgba(47, 43, 39, 0.12);
+}
+
+.story-inline-image figcaption,
+.story-wide-image figcaption {
+  margin-top: 0.75rem;
+  color: #6f6254;
+  font-size: 0.95rem;
+  font-style: italic;
+  line-height: 1.45;
+}
 
 
 /* ---------- Rock Gallery ---------- */
@@ -434,6 +476,34 @@ nav a:hover {
 
 .postscript-sources li {
   margin-bottom: 0.75rem;
+}
+
+
+
+/* ---------- Credits ---------- */
+
+.credits {
+  margin-top: 2rem;
+}
+
+.credits-list {
+  margin-top: 1.25rem;
+}
+
+.credits-list p {
+  padding: 1rem 0;
+  margin: 0;
+  border-top: 1px solid #e1d8cc;
+}
+
+.credits-list p:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.credits-list strong {
+  font-family: "Aleo", Georgia, serif;
+  font-size: 1.1rem;
 }
 
 
