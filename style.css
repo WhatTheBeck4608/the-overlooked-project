@@ -331,6 +331,14 @@ nav a:hover {
   font-size: 1.08rem;
 }
 
+.story-page > .intro {
+  margin-top: 0;
+  margin-bottom: 2.5rem;
+  font-size: 1.2rem;
+  line-height: 1.5;
+  font-style: italic;
+}
+
 .story-feature-image {
   max-width: 1200px;
   margin: 2rem auto 0;
@@ -428,6 +436,24 @@ nav a:hover {
   object-position: top center;
 }
 
+.two-rock-gallery {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.two-rock-gallery img {
+  height: 420px;
+  object-fit: cover;
+}
+
+@media (max-width: 700px) {
+  .two-rock-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .two-rock-gallery img {
+    height: auto;
+  }
+}
 
 /* ---------- Record Cards ---------- */
 
